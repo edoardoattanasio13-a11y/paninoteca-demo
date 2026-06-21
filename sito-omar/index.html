@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Il Panino da Omar — Paninoteca Livorno</title>
+<meta name="description" content="La paninoteca livornese in Piazza XI Maggio, Livorno. Ingredienti scelti, ricette di scuola e qualche follia. Sul posto, da asporto o a domicilio.">
+<meta property="og:title" content="Il Panino da Omar — Paninoteca Livorno">
+<meta property="og:description" content="La paninoteca livornese in Piazza XI Maggio. Ingredienti scelti, ricette di scuola e qualche follia.">
+<meta property="og:type" content="website">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-paper overflow-x-hidden">
+
+<!-- NAV -->
+<nav class="sticky top-0 z-50 backdrop-blur-md" style="background: rgba(74,10,20,0.92); border-bottom: 2px solid rgba(245,197,24,0.25);">
+  <div class="max-w-7xl mx-auto px-6 py-1 flex items-center justify-between">
+    <a href="#hero" class="flex items-center">
+      <img src="assets/omar-logo.png" alt="Omar Paninoteca Livorno" class="h-20 md:h-28 w-auto my-[-1rem] md:my-[-1.5rem]" />
+    </a>
+    <div class="hidden md:flex items-center gap-7 text-sm font-semibold">
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#componi" class="nav-link">Componi il tuo</a>
+      <a href="#bibite" class="nav-link">Bibite</a>
+      <a href="#contatti" class="nav-link">Dove siamo</a>
+    </div>
+    <a href="tel:+393406705066" class="sticker px-4 py-2 text-xs md:text-sm font-bungee">
+      <iconify-icon icon="ph:phone-fill" class="inline mr-1"></iconify-icon>340 670 5066
+    </a>
+    <button id="menuBtn" class="md:hidden flex flex-col justify-center gap-1.5 p-2 ml-2" aria-label="Apri menu" aria-expanded="false">
+      <span class="block w-6 h-0.5 transition-all" style="background: var(--crema);"></span>
+      <span class="block w-6 h-0.5 transition-all" style="background: var(--crema);"></span>
+      <span class="block w-6 h-0.5 transition-all" style="background: var(--crema);"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-40 md:hidden">
+  <div class="absolute inset-0 bg-black/60" id="menuOverlay"></div>
+  <div class="absolute top-0 right-0 h-full w-64 flex flex-col pt-28 pb-8 px-8" style="background: var(--bordeaux-dark); border-left: 2px solid rgba(245,197,24,0.25);">
+    <nav class="flex flex-col gap-8">
+      <a href="#menu" class="nav-link font-bungee text-lg" onclick="closeMobileMenu()">Menu</a>
+      <a href="#componi" class="nav-link font-bungee text-lg" onclick="closeMobileMenu()">Componi il tuo</a>
+      <a href="#bibite" class="nav-link font-bungee text-lg" onclick="closeMobileMenu()">Bibite</a>
+      <a href="#contatti" class="nav-link font-bungee text-lg" onclick="closeMobileMenu()">Dove siamo</a>
+    </nav>
+    <div class="mt-10">
+      <a href="tel:+393406705066" class="sticker inline-flex items-center gap-2 px-5 py-3 font-bungee text-sm">
+        <iconify-icon icon="ph:phone-fill"></iconify-icon> 340 670 5066
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero" class="relative pt-12 pb-20 px-6">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+    <div class="relative z-10">
+      <p class="font-hand text-3xl md:text-4xl" style="color: var(--giallo);">Boia dé, che panini!</p>
+      <h1 class="sr-only">Il Panino da Omar</h1>
+      <img src="assets/omar-hero-logo.png" alt="Il Panino da Omar" class="w-full max-w-[520px] mt-2 -mb-8" />
+      <p class="text-lg md:text-xl opacity-90 max-w-lg">
+        La paninoteca livornese in <strong>Piazza XI Maggio</strong>. Ingredienti scelti, ricette di scuola e qualche follia. Sul posto, da asporto o a domicilio.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#menu" class="sticker px-6 py-3 font-bungee text-sm inline-flex items-center gap-2">
+          <iconify-icon icon="ph:fork-knife-fill"></iconify-icon> Vedi il menu
+        </a>
+        <a href="#contatti" class="px-6 py-3 rounded-full font-bungee text-sm inline-flex items-center gap-2 border-2"
+           style="border-color: var(--giallo); color: var(--crema);">
+          <iconify-icon icon="ph:map-pin-fill"></iconify-icon> Come arrivare
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-6 text-sm">
+        <div class="flex items-center gap-2">
+          <iconify-icon icon="ph:star-fill" style="color: var(--giallo);" class="text-xl"></iconify-icon>
+          <span><strong>4,7</strong> · 354 recensioni Google</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <iconify-icon icon="ph:moped-fill" style="color: var(--giallo);" class="text-xl"></iconify-icon>
+          <span>Domicilio: 11.30–14.30 / 18.30–21.30</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative flex justify-center items-center min-h-[460px]">
+      <div class="relative floaty">
+        <img src="assets/omar-personaggio.png" alt="Omar con il panino" class="w-[300px] md:w-[420px] drop-shadow-2xl" />
+      </div>
+      <div class="absolute top-6 right-2 sticker px-4 py-2 text-xs font-bungee" style="transform: rotate(8deg);">
+        <iconify-icon icon="ph:star-fill" class="inline"></iconify-icon> 4,7 ★
+      </div>
+      <div class="absolute bottom-12 left-0 sticker px-4 py-2 text-xs font-bungee" style="transform: rotate(-10deg);">
+        DAL 1986 (più o meno)
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="px-6 py-20" style="background: var(--bordeaux-dark);">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-hand text-2xl opacity-90" style="color: var(--giallo);">Ecco i nostri panini</p>
+      <h2 class="section-title">Il Menu</h2>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3 mb-12" id="menuTabs">
+      <button class="tab-btn active" data-cat="classici">Classici</button>
+      <button class="tab-btn" data-cat="vecchia">Vecchia Scuola</button>
+      <button class="tab-btn" data-cat="speciali">Speciali e Novità</button>
+      <button class="tab-btn" data-cat="ammodo">Fate Ammodo</button>
+    </div>
+    <div id="menuGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- COMPONI IL TUO -->
+<section id="componi" class="px-6 py-20">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-10">
+      <p class="font-hand text-2xl opacity-90" style="color: var(--giallo);">Sbizzarrisciti</p>
+      <h2 class="section-title">Componi il tuo Panino</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mb-10">
+      <button class="panino-card p-6 text-left base-btn" data-base="affettato">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-bungee text-xl" style="color: var(--giallo);">AFFETTATO + SALSA</span>
+          <span class="price-tag">€ 6,00</span>
+        </div>
+        <p class="opacity-70 text-sm">Base con un affettato a scelta + una salsa.</p>
+      </button>
+      <button class="panino-card p-6 text-left base-btn" data-base="carne">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-bungee text-xl" style="color: var(--giallo);">CARNE + SALSA</span>
+          <span class="price-tag">€ 7,00</span>
+        </div>
+        <p class="opacity-70 text-sm">Base con una carne a scelta + una salsa.</p>
+      </button>
+    </div>
+
+    <div class="space-y-8" id="componiIngr">
+      <div>
+        <h3 class="font-bungee mb-3" style="color: var(--giallo);">1. Scegli la <span id="baseLabel">base</span></h3>
+        <div class="flex flex-wrap gap-2" id="baseList"></div>
+      </div>
+      <div>
+        <h3 class="font-bungee mb-3" style="color: var(--giallo);">2. Aggiungi una salsa</h3>
+        <div class="flex flex-wrap gap-2" id="salseList"></div>
+      </div>
+      <div>
+        <h3 class="font-bungee mb-3" style="color: var(--giallo);">3. Formaggi <span class="text-xs opacity-60 font-sans">(extra)</span></h3>
+        <div class="flex flex-wrap gap-2" id="formaggiList"></div>
+      </div>
+      <div>
+        <h3 class="font-bungee mb-3" style="color: var(--giallo);">4. Verdure <span class="text-xs opacity-60 font-sans">(extra)</span></h3>
+        <div class="flex flex-wrap gap-2" id="verdureList"></div>
+      </div>
+    </div>
+
+    <!-- Riepilogo -->
+    <div class="mt-10 panino-card p-6 md:p-8">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-bungee text-2xl" style="color: var(--giallo);">Il tuo panino</h3>
+        <span class="price-tag text-base" id="totale">€ 0,00</span>
+      </div>
+      <ul id="riepilogo" class="space-y-1 text-sm opacity-90 mb-5">
+        <li class="opacity-60 italic">Seleziona la base per iniziare…</li>
+      </ul>
+      <div class="mb-5">
+        <label class="font-bungee text-xs block mb-2" style="color: var(--giallo);">Il tuo nome (opzionale)</label>
+        <input id="nomeInput" type="text" placeholder="Es. Marco…" maxlength="40"
+               class="px-4 py-2 rounded-full text-sm w-full md:w-64"
+               style="background: rgba(255,255,255,0.08); border: 1.5px solid rgba(245,197,24,0.3); color: var(--crema); outline: none;" />
+      </div>
+      <div class="flex items-center gap-3 flex-wrap">
+        <a id="ordinaWa" href="#" target="_blank"
+           class="wa-disabled inline-flex items-center gap-2 px-6 py-3 rounded-full font-bungee text-sm"
+           style="background:#25D366; color:#fff;">
+          <iconify-icon icon="ph:whatsapp-logo-fill" class="text-xl"></iconify-icon>
+          Ordina su WhatsApp
+        </a>
+        <span id="waHint" class="text-xs opacity-60 italic">Scegli base e salsa per abilitare l'ordine</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIBITE -->
+<section id="bibite" class="px-6 py-20" style="background: var(--bordeaux-dark);">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-hand text-2xl opacity-90" style="color: var(--giallo);">Per accompagnare</p>
+      <h2 class="section-title">Listino Bibite</h2>
+    </div>
+    <div class="panino-card p-6 md:p-10 grid md:grid-cols-2 gap-x-12 gap-y-1" id="bibiteList"></div>
+  </div>
+</section>
+
+<!-- CONTATTI -->
+<section id="contatti" class="px-6 py-20">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-hand text-2xl opacity-90" style="color: var(--giallo);">Vieni a trovarci</p>
+      <h2 class="section-title">Dove siamo</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="panino-card p-8 relative">
+        <span class="tape tape-l"></span>
+        <span class="tape tape-r"></span>
+        <h3 class="font-bungee text-2xl mb-6" style="color: var(--giallo);">Il Panino da Omar</h3>
+
+        <div class="space-y-5">
+          <div class="flex items-start gap-3">
+            <iconify-icon icon="ph:map-pin-fill" class="text-2xl mt-0.5" style="color: var(--giallo);"></iconify-icon>
+            <div>
+              <div class="font-semibold">Piazza XI Maggio, 8</div>
+              <div class="opacity-70 text-sm">57122 Livorno (LI)</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <iconify-icon icon="ph:phone-fill" class="text-2xl mt-0.5" style="color: var(--giallo);"></iconify-icon>
+            <a href="tel:+393406705066" class="hover:underline">340 670 5066</a>
+          </div>
+          <div class="flex items-start gap-3">
+            <iconify-icon icon="ph:clock-fill" class="text-2xl mt-0.5" style="color: var(--giallo);"></iconify-icon>
+            <div class="text-sm">
+              <div class="font-semibold mb-1">Da lunedì a sabato</div>
+              <div>11.00 – 15.00 · 16.30 – 21.30</div>
+              <div class="mt-2 font-semibold">Domicilio</div>
+              <div>11.30 – 14.30 · 18.30 – 21.30</div>
+              <div class="mt-2 opacity-70">Chiusi la domenica</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <iconify-icon icon="ph:instagram-logo-fill" class="text-2xl mt-0.5" style="color: var(--giallo);"></iconify-icon>
+            <a href="https://instagram.com/ilpaninodaomar" target="_blank" class="hover:underline">@ilpaninodaomar</a>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-yellow-500/20">
+          <p class="text-sm opacity-80 mb-3">Per prenotazioni dalle 11.00 alle 21.00 chiama il numero:</p>
+          <a href="tel:+393406705066" class="sticker inline-flex items-center gap-2 px-5 py-3 font-bungee text-sm">
+            <iconify-icon icon="ph:phone-fill"></iconify-icon> 340 670 5066
+          </a>
+          <a href="https://wa.me/393406705066" target="_blank" class="ml-2 inline-flex items-center gap-2 px-5 py-3 rounded-full font-bungee text-sm"
+             style="background:#25D366; color:#fff;">
+            <iconify-icon icon="ph:whatsapp-logo-fill"></iconify-icon> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3">
+        <div class="rounded-3xl overflow-hidden border-4" style="border-color: var(--giallo); min-height: 420px;">
+          <iframe
+            src="https://www.google.com/maps?q=Piazza+XI+Maggio+8,+57122+Livorno&output=embed"
+            width="100%" height="100%" style="border:0; min-height:420px;"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="text-center">
+          <a href="https://maps.google.com/?q=Piazza+XI+Maggio+8,+57122+Livorno" target="_blank"
+             class="sticker inline-flex items-center gap-2 px-5 py-2 font-bungee text-xs">
+            <iconify-icon icon="ph:navigation-arrow-fill"></iconify-icon> Apri in Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="px-6 py-10" style="background: var(--bordeaux-dark); border-top: 2px solid rgba(245,197,24,0.25);">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+    <div class="font-bungee" style="color: var(--giallo);">IL PANINO DA OMAR</div>
+    <div class="opacity-70 text-center">© 2026 · Piazza XI Maggio 8, Livorno · 340 670 5066</div>
+    <div class="flex items-center gap-4">
+      <a href="https://instagram.com/ilpaninodaomar" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity flex items-center gap-1 text-xs">
+        <iconify-icon icon="ph:instagram-logo-fill" style="color: var(--giallo);"></iconify-icon>
+        @ilpaninodaomar
+      </a>
+      <div class="font-hand text-xl" style="color: var(--giallo);">Boia dé, ciao!</div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/393406705066" target="_blank" class="wa-float" aria-label="WhatsApp">
+  <iconify-icon icon="ph:whatsapp-logo-fill" class="text-3xl"></iconify-icon>
+</a>
+
+<script src="js/app.js"></script>
+</body>
+</html>
